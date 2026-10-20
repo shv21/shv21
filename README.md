@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/shivraj-jadhav-bb1618378/">
+  <a href="https://linkedin.com/in/shivraj">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://x.com/shvraj21">
