@@ -14,7 +14,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://x.com/theshv21">
-    <img src="https://cdn.simpleicons.org/x/000000" width="30" height="30" alt="X" />
+    <img src="https://cdn.simpleicons.org/x/FFF" width="30" height="30" alt="X" />
   </a>
   &nbsp;&nbsp;
   <a href="https://instagram.com/shv4uh">
