@@ -1,3 +1,5 @@
+
+<!-- Animated Header -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Backend+Engineering;JavaScript+%7C+Node.js+%7C+React;AI%2FML+Learner;Building+AI-Powered+Applications" alt="Typing SVG" />
 </p>
@@ -14,7 +16,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://x.com/theshv21">
-    <img src="https://cdn.simpleicons.org/x/FFF" width="30" height="30" alt="X" />
+    <img src="https://cdn.simpleicons.org/x/fff" width="30" height="30" alt="X" />
   </a>
   &nbsp;&nbsp;
   <a href="https://instagram.com/shv4uh">
@@ -42,16 +44,13 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,python,html,css,react,tailwind,nodejs,express,mongodb,git,github,postman,vite,vercel,netlify,vscode,ubuntu" alt="Tech Stack" />
-</p>
-
-<p >
-  <img src="https://cdn.simpleicons.org/numpy/013243" width="48" height="48" alt="NumPy" />
+  <img src="https://cdn.simpleicons.org/numpy/013243" width="43" height="43" alt="NumPy" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" alt="Pandas" />
+  <img src="https://cdn.simpleicons.org/pandas/150458" width="43" height="43" alt="Pandas" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/fastapi/009688" width="48" height="48" alt="FastAPI" />
+  <img src="https://cdn.simpleicons.org/fastapi/009688" width="43" height="43" alt="FastAPI" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/render/46E3B7" width="48" height="48" alt="Render" />
+  <img src="https://cdn.simpleicons.org/render/46E3B7" width="43" height="43" alt="Render" />
 </p>
 
 ---
