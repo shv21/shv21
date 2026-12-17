@@ -10,23 +10,6 @@
   <strong>Full-Stack Developer | Backend Engineering | AI/ML Explorer</strong>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/shivraj">
-    <img src="https://img.icons8.com/color/48/linkedin.png" width="30" height="30" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/theshv21">
-    <img src="https://cdn.simpleicons.org/x/fff" width="30" height="30" alt="X" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://instagram.com/shv4uh">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="30" height="30" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:shivraj25@navgurukul.org">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="30" height="30" alt="Email" />
-  </a>
-</p>
 
 ---
 
@@ -44,13 +27,7 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,python,html,css,react,tailwind,nodejs,express,mongodb,git,github,postman,vite,vercel,netlify,vscode,ubuntu" alt="Tech Stack" />
-  <img src="https://cdn.simpleicons.org/numpy/013243" width="43" height="43" alt="NumPy" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="43" height="43" alt="Pandas" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/fastapi/009688" width="43" height="43" alt="FastAPI" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/render/46E3B7" width="43" height="43" alt="Render" />
+
 </p>
 
 ---
