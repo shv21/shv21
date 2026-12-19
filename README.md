@@ -12,13 +12,26 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  I'm a <strong>Full-Stack Developer</strong> focused on <strong>JavaScript, Node.js, and backend engineering.</strong> I enjoy building scalable web applications and diving into <strong>AI/ML with Python</strong> to create intelligent solutions that solve real-world problems.
+  I'm a <strong>Full-Stack Developer</strong> focused on <strong>JavaScript, Node.js, and backend engineering.</strong> I build scalable web applications with React, Express and MongoDB, and explore <strong>AI/ML with Python</strong> to solve real-world problems.
   <br/><br/>
-  🔭 I’m currently working on <strong>AI-powered applications</strong><br/>
-  🌱 I’m currently learning <strong>Machine Learning & Deep Learning</strong><br/>
-  🤝 I’m open to collaborating on <strong>open-source and startup projects</strong><br/>
-  📫 How to reach me: <strong>shivraj@example.com</strong> (update this!)
+  🔭 Currently building <strong>full-stack products</strong> and <strong>AI-powered applications</strong><br/>
+  🌱 Learning <strong>Machine Learning &amp; Deep Learning</strong><br/>
+  🤝 Open to <strong>full-stack / backend roles</strong> and open-source collaboration<br/>
+  📍 Based in <strong>India</strong><br/>
+  📫 Reach me at <strong>shivraj@navgurukul.org</strong>
 </p>
+
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+| Project | What it does |
+| :--- | :--- |
+| [HaqSetu](https://github.com/shv21/HaqSetu) | Multilingual (Hindi / Marathi / English) portal that helps rural women and informal workers discover government schemes they are eligible for, with eligibility checks and document checklists. |
+| [collabsphere](https://github.com/shv21/collabsphere) | AI-powered developer collaboration platform for coordinating projects and working together effectively. |
+| [Expense-Tracker-API](https://github.com/shv21/Expense-Tracker-API) | Python API for recording and querying expenses. |
+| [news-dashboard](https://github.com/shv21/news-dashboard) | Lightweight dashboard that aggregates the latest news from multiple sources through REST APIs. |
+| [Student-Feedback-Manager](https://github.com/shv21/Student-Feedback-Manager) | JavaScript app for collecting and managing student feedback. |
 
 ---
 
@@ -28,11 +41,7 @@
   <img src="https://skillicons.dev/icons?i=js,python,html,css,react,tailwind,nodejs,express,mongodb,git,github,postman,vite,vercel,netlify,vscode,ubuntu,linux,Numpy,Pandas&theme=dark" alt="Tech Stack" />
 </p>
 
-
-
 ---
-
-
 
 <h2 align="center">🤝 Connect With Me</h2>
 
@@ -48,10 +57,6 @@
   </a>
 </p>
 
-
-
 <p align="center">
   <i>Thanks for visiting my profile! 🚀</i>
 </p>
-
-</details>
