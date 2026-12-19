@@ -25,7 +25,7 @@
 <h2 align="center">💻 Tech Stack & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,numpy,pandas,html,css,react,tailwind,nodejs,express,mongodb,git,github,postman,vite,vercel,netlify,vscode,ubuntu,linux&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=js,python,html,css,react,tailwind,nodejs,express,mongodb,git,github,postman,vite,vercel,netlify,vscode,ubuntu,linux,Numpy,Pandas&theme=dark" alt="Tech Stack" />
 </p>
 
 
