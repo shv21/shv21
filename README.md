@@ -29,7 +29,6 @@
 | :--- | :--- |
 | [HaqSetu](https://github.com/shv21/HaqSetu) | Multilingual (Hindi / Marathi / English) portal that helps rural women and informal workers discover government schemes they are eligible for, with eligibility checks and document checklists. |
 | [collabsphere](https://github.com/shv21/collabsphere) | AI-powered developer collaboration platform for coordinating projects and working together effectively. |
-| [Expense-Tracker-API](https://github.com/shv21/Expense-Tracker-API) | Python API for recording and querying expenses. |
 | [news-dashboard](https://github.com/shv21/news-dashboard) | Lightweight dashboard that aggregates the latest news from multiple sources through REST APIs. |
 | [Student-Feedback-Manager](https://github.com/shv21/Student-Feedback-Manager) | JavaScript app for collecting and managing student feedback. |
 
